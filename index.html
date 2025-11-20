@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+  <!-- ...hero... -->
+  <section class="hero">
+
+
+    <div class="btn-group d-flex   gap-3" role="group" aria-label="Basic mixed styles example">
+      <button type="button" class="btn btn-danger">Left</button>
+      <button type="button" class="btn btn-danger">Middle</button>
+      <button type="button" class="btn btn-danger">Right</button>
+    </div>
+
+    <img class="bgImg" src="./assets/img/post12-copyright.jpg" alt="">
+    <div class="container">
+      <div class="heroInner">
+        <div class="row">
+          <div class="col-lg-4">
+            <div class="heroText">
+              <h2>Lorem ipsum dolor sit amet.</h2>
+              <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officiis soluta voluptatum earum accusantium
+                inventore alias voluptatem quis fugit atque nulla amet delectus ipsam quod natus in, doloremque repellat
+                tempore. Sed vel nisi deserunt ab repellat debitis earum autem voluptatibus nemo.</p>
+              <a class="btn btn-danger" href="#">Sign In</a>
+            </div>
+
+          </div>
+          <div class="col-lg-4"></div>
+          <div class="col-lg-4">
+            <div class="Des">
+              <figcaption>
+                <h4>Lorem ipsum dolor sit amet consectetur adipisicing.</h4>
+                <figure class="DesImg">
+                  <img class="Image" src="./assets/img/181_1-2-copyright.jpg" alt="">
+                </figure>
+                <h4 class="DesHeading">
+                  <small>Lorem ipsum dolor</small> sit amet consectetur adipisicing.
+                </h4>
+              </figcaption>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="handlers">
+      <div class="container ">
+        <div class="scrollbtn d-flex align-items-center justify-content-between">
+          <button class=" btn-danger ms-5  btncst">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-arrow-down-icon lucide-arrow-down">
+              <path d="M12 5v14" />
+              <path d="m19 12-7 7-7-7" />
+            </svg> Scroll Down
+          </button>
+
+
+          <ul class="Smhandlers d-flex align-items-center    gap-3">
+            <li>
+              <a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-facebook-icon lucide-facebook text-white">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="lucide lucide-twitter-icon lucide-twitter text-white">
+                  <path
+                    d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class=" text-white lucide lucide-dribbble-icon lucide-dribbble">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94" />
+                  <path d="M21.75 12.84c-6.62-1.41-12.14 1-16.38 6.32" />
+                  <path d="M8.56 2.75c4.37 6 6 9.42 8 17.72" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class=" text-white lucide lucide-instagram-icon lucide-instagram">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ...swipercards... -->
+
+  <section class="swipercards">
+    <div class="container">
+      <div class="SvcCrdInnr">
+
+
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+
+              <div class="cards py-3 justify-content-center bg-white gap-4">
+
+                <figure class="cardImg">
+                  <img src="./assets/img/club-1-copyright.png" alt="">
+                </figure>
+
+                <figcaption>
+                  <span class="datacap">Aug 25, 2025</span>
+
+                  <h2 class="scorecap">120-110</h2>
+
+                  <span class="leaguecap">Premier League</span>
+
+                  <h6>Bentleigh</h6>
+
+                </figcaption>
+
+                <figure class="cardImg">
+                  <img src="./assets/img/club-2-copyright.png" alt="">
+                </figure>
+
+              </div>
+            </div>
+
+
+            <div class="swiper-slide">
+
+              <div class="cards py-3 bg-white d-flex justify-content-center gap-4">
+
+                <figure class="cardImg">
+                  <img src="./assets/img/club-1-copyright.png" alt="">
+                </figure>
+
+                <figcaption>
+                  <span class="datacap">Aug 25, 2025</span>
+
+                  <h2 class="scorecap">120-110</h2>
+
+                  <span class="leaguecap">Premier League</span>
+
+                  <h6>Bentleigh</h6>
+
+                </figcaption>
+
+                <figure class="cardImg">
+                  <img src="./assets/img/club-2-copyright.png" alt="">
+                </figure>
+
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+
+              <div class="cards py-3 justify-content-center bg-white gap-4">
+
+                <figure class="cardImg">
+                  <img src="./assets/img/club-1-copyright.png" alt="">
+                </figure>
+
+                <figcaption>
+                  <span class="datacap">Aug 25, 2025</span>
+
+                  <h2 class="scorecap">120-110</h2>
+
+                  <span class="leaguecap">Premier League</span>
+
+                  <h6>Bentleigh</h6>
+
+                </figcaption>
+
+                <figure class="cardImg">
+                  <img src="./assets/img/club-2-copyright.png" alt="">
+                </figure>
+
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+
+              <div class="cards py-3 justify-content-center bg-white  gap-4">
+
+                <figure class="cardImg">
+                  <img src="./assets/img/club-1-copyright.png" alt="">
+                </figure>
+
+                <figcaption>
+                  <span class="datacap">Aug 25, 2025</span>
+
+                  <h2 class="scorecap">120-110</h2>
+
+                  <span class="leaguecap">Premier League</span>
+
+                  <h6>Bentleigh</h6>
+
+                </figcaption>
+
+                <figure class="cardImg">
+                  <img src="./assets/img/club-2-copyright.png" alt="">
+                </figure>
+
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+
+              <div class="cards py-3 justify-content-center bg-white gap-4">
+
+                <figure class="cardImg">
+                  <img src="./assets/img/club-1-copyright.png" alt="">
+                </figure>
+
+                <figcaption class="d-block px-2">
+                  <span class="d-block datacap">Aug 25, 2025</span>
+
+                  <h2 class="d-block scorecap">120-110</h2>
+
+                  <span class="d-block leaguecap">Premier League</span>
+
+                  <span class="d-block">Sydney</span>
+
+                </figcaption>
+
+                <figure class="cardImg">
+                  <img src="./assets/img/club-2-copyright.png" alt="">
+                </figure>
+
+              </div>
+            </div>
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ...rowcolcards... -->
+
+  <div class="sec3">
+    <div class="container">
+      <p class="text-black fs-7 fw-bold mt-5 mb-3  ">OUR ARTICLES</p>
+
+
+      <h3 class="text-black fw-bold mt-4 mb-5">Trending Now</h3>
+
+
+      <div class="row " data-aos="fade-down" data-aos-duration="3000">
+
+        <div class="col-lg-6">
+          <img class="sec3Img " src="./assets/img/post51-copyright.jpg" alt="">
+          <div class="description d-flex ">
+            <div class="ImgDes">
+              <div class="date  mx-3 mt-4">
+                <span class="text-black fw-bold fs-2  ">
+                  09
+                </span>
+              </div>
+              <div class="month mx-3">
+                <span class="text-black fw-bold fs-7    ">
+                  AUG
+                </span>
+              </div>
+
+            </div>
+            <div class="desc">
+              <h3 class=" text-black  fw-bold ms-5 mt-4 fs-7 ">
+                The third team to win back-to- <br>
+                back tournaments
+              </h3>
+
+              <p class="mx-5 mt-4">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Itaque numquam necessitatibus
+                sequi consequuntur officiis.
+              </p>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-lg-6 ">
+
+          <!-- .....card1.... -->
+          <div class="cardss d-flex gap-4 align-items-center">
+            <figure>
+              <img class="Image" src="./assets/img/post50-copyright.jpg" alt="">
+            </figure>
+
+            <figcaption>
+              <div class=" d-flex align-items-center">
+                <p class="fw-bold fs-7 text-black">CHAMPIONS </p>
+                <p class="ms-2">. Aug 12, 2023</p>
+              </div>
+
+              <h6 class="fw-bold">Live Cricket Score of Ind vs <br> Pak,ICC World Cup </h6>
+
+            </figcaption>
+          </div>
+
+
+          <!-- ....card2.... -->
+
+          <div class="cardss d-flex gap-4 align-items-center">
+            <figure>
+              <img class="Image" src="./assets/img/post49-copyright.jpg" alt="">
+            </figure>
+
+            <figcaption>
+              <div class="expl d-flex align-items-center">
+                <p class="fw-bold fs-7 text-black">CHAMPIONS </p>
+                <p class="ms-2">. Aug 11, 2023</p>
+              </div>
+
+
+              <h6 class="fw-bold">Real cricket fans get on a <br>hatred trained to Delhi </h6>
+
+            </figcaption>
+          </div>
+
+
+
+          <!-- ....card3... -->
+
+          <div class="cardss d-flex gap-4 align-items-center">
+            <figure>
+              <img class="Image" src="./assets/img/post48-copyright.jpg" alt="">
+            </figure>
+
+            <figcaption>
+              <div class="expl d-flex align-items-center">
+                <p class="fw-bold fs-7 text-black">CHAMPIONS </p>
+                <p class="ms-">. Aug 10, 2023</p>
+              </div>
+
+
+              <h6
+                class="c:\Users\HP\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{9C755E94-A98F-4010-8D91-B0D669526BDC}.pngfw-bold">
+                Australian Champions take a <br> world tour to score </h6>
+
+            </figcaption>
+          </div>
+
+        </div>
+
+
+
+
+
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- ...tables... -->
+  <section class="csttbl">
+    <div class="container">
+
+
+      <div class="Innertable">
+        <p class="csttblh1">TABLE</p>
+        <p class="csttblh2">Premier League</p>
+        <div class="InnerTableHeading"> Team Standing</div>
+        <div class="Row1">
+          <b class="Pos"> Pos</b>
+          <b class="Team">Team</b>
+          <b class="ESc">E</b>
+          <b class="WSc">W</b>
+          <b class="LSc">L</b>
+          <b class="PSc">P</b>
+
+        </div>
+
+
+        <div class="row2">
+          <b class="Pos1">1</b>
+          <b class="Team1">
+            <div class="TeamdecImg">
+
+
+              <figure class="TeamImg">
+                <img src="./assets/img/club-1-copyright.png" alt="">
+              </figure>
+              <span class="TxtClr">Spin</span>
+            </div>
+
+          </b>
+          <b class="ESc1">7</b>
+          <b class="WSc1">9</b>
+          <b class="LSc1">3</b>
+          <b class="PSc1">0</b>
+        </div>
+
+        <!-- ..r3.. -->
+        <div class="row2">
+          <b class="Pos1">2</b>
+          <b class="Team1">
+            <div class="TeamdecImg">
+
+
+              <figure class="TeamImg">
+                <img src="./assets/img/club-2-copyright.png" alt="">
+              </figure>
+              <span class="TxtClr">Eagles</span>
+            </div>
+
+          </b>
+          <span class="ESc1">6</span>
+          <span class="WSc1">2</span>
+          <span class="LSc1">9</span>
+          <span class="PSc1">2</span>
+        </div>
+        <!-- r4 -->
+        <div class="row2">
+          <b class="Pos1">3</b>
+          <b class="Team1">
+            <div class="TeamdecImg">
+
+
+              <figure class="TeamImg">
+                <img src="./assets/img/club-3-copyright.png" alt="">
+              </figure>
+              <span class="TxtClr">Bluebirds</span>
+            </div>
+
+          </b>
+          <span class="ESc1">5</span>
+          <span class="WSc1">4</span>
+          <span class="LSc1">1</span>
+          <span class="PSc1">8</span>
+        </div>
+        <!--  r4 -->
+        <div class="row2">
+          <b class="Pos1">4</b>
+          <b class="Team1">
+            <div class="TeamdecImg">
+
+
+              <figure class="TeamImg">
+                <img src="./assets/img/club-4-copyright.png" alt="">
+              </figure>
+              <span class="TxtClr">Sharks</span>
+            </div>
+
+          </b>
+          <span class="ESc1">4</span>
+          <span class="WSc1">0</span>
+          <span class="LSc1">8</span>
+          <span class="PSc1">3</span>
+        </div>
+        <!-- ..r5.. -->
+        <div class="row2">
+          <b class="Pos1">5</b>
+          <b class="Team1">
+            <div class="TeamdecImg">
+
+
+              <figure class="TeamImg">
+                <img src="./assets/img/club-5-copyright.png" alt="">
+              </figure>
+              <span class="TxtClr">Spin</span>
+            </div>
+
+          </b>
+          <span class="ESc1">2</span>
+          <span class="WSc1">4</span>
+          <span class="LSc1">7</span>
+          <span class="PSc1">3</span>
+        </div>
+        <!-- ..r6.. -->
+        <div class="row2">
+          <b class="Pos1">6</b>
+          <b class="Team1">
+            <div class="TeamdecImg">
+
+
+              <figure class="TeamImg">
+                <img src="./assets/img/club-3-copyright.png" alt="">
+              </figure>
+              <span class="TxtClr">Spin</span>
+            </div>
+
+          </b>
+          <span class="ESc1">2</span>
+          <span class="WSc1">1</span>
+          <span class="LSc1">7</span>
+          <span class="PSc1">1</span>
+        </div>
+
+
+        <!-- ...r7... -->
+        <div class="row2">
+          <b class="Pos1">7</b>
+          <b class="Team1">
+            <div class="TeamdecImg">
+
+
+              <figure class="TeamImg">
+                <img src="./assets/img/club-4-copyright.png" alt="">
+              </figure>
+              <span class="TxtClr">Kangaroos</span>
+            </div>
+
+          </b>
+          <span class="ESc1">2</span>
+          <span class="WSc1">9</span>
+          <span class="LSc1">1</span>
+          <span class="PSc1">7</span>
+        </div>
+
+
+        <!-- ..r8.. -->
+        <div class="row2">
+          <b class="Pos1">8</b>
+          <b class="Team1">
+            <div class="TeamdecImg">
+
+
+              <figure class="TeamImg">
+                <img src="./assets/img/club-2-copyright.png" alt="">
+              </figure>
+              <span class="TxtClr">Durham</span>
+            </div>
+
+          </b>
+          <span class="ESc1">6</span>
+          <span class="WSc1">4</span>
+          <span class="LSc1">2</span>
+          <span class="PSc1">8</span>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+  <!-- ....statsrow.... -->
+
+  <section class="statsrow">
+    <div class="container">
+      <div class="statsrowInner">
+        <div class="row">
+          <div class="col-lg-3">
+            <p class="detailstats">
+              <span class="catgry">People</span>
+              <span class="cnts">90+</span>
+            </p>
+          </div>
+
+          <div class="col-lg-3">
+            <p class="detailstats">
+              <span class="catgry">Matches</span>
+              <span class="cnts">2548</span>
+            </p>
+          </div>
+
+          <div class="col-lg-3">
+            <p class="detailstats">
+              <span class="catgry">Years</span>
+              <span class="cnts">25+</span>
+            </p>
+          </div>
+
+          <div class="col-lg-3">
+            <p class="detailstats">
+              <span class="catgry">Trophies</span>
+              <span class="cnts">256</span>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ...picswipers... -->
+  <section class="picsrowswiper">
+    <div class="container">
+
+      <div class="textAbvSwpr">
+        <p class="mainhd">PLAYERS</p>
+        <p class="subhd">Our Main Team</p>
+      </div>
+
+
+      <div class="picsrowswiperInner">
+
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <figure class="picbgswiper">
+                <img class="picImgswiper" src="./assets/img/2-copyright-768x985.jpg" alt="">
+              </figure>
+              <figcaption class="picsrowcap">
+                <span class="Pname">calebrenolds</span>
+
+                <span class="Pcat"> wicketkeeper</span>
+
+              </figcaption>
+            </div>
+
+            <div class="swiper-slide">
+              <figure class="picbgswiper">
+                <img class="picImgswiper" src="./assets/img/3-copyright-768x985.jpg" alt="">
+              </figure>
+              <figcaption class="picsrowcap">
+                <span class="Pname">Elijeh thornton</span>
+
+                <span class="Pcat"> Batsman</span>
+
+              </figcaption>
+            </div>
+
+            <div class="swiper-slide">
+              <figure class="picbgswiper">
+                <img class="picImgswiper" src="./assets/img/4-copyright-768x985.jpg" alt="">
+              </figure>
+              <figcaption class="picsrowcap">
+                <span class="Pname">Silas Grant</span>
+
+                <span class="Pcat">Bawler</span>
+
+              </figcaption>
+            </div>
+
+            <div class="swiper-slide">
+              <figure class="picbgswiper">
+                <img class="picImgswiper" src="./assets/img/8-copyright-768x985.jpg" alt="">
+              </figure>
+              <figcaption class="picsrowcap">
+                <span class="Pname">Brendon McCullum</span>
+
+                <span class="Pcat"> wicketkeeper</span>
+
+              </figcaption>
+            </div>
+
+            <div class="swiper-slide">
+              <figure class="picbgswiper">
+                <img class="picImgswiper" src="./assets/img/10-copyright-768x985.jpg" alt="">
+              </figure>
+              <figcaption class="picsrowcap">
+                <span class="Pname">Paul Collingwood</span>
+
+                <span class="Pcat"> bawler</span>
+
+              </figcaption>
+            </div>
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+       <!-- ..latestcards... -->
+<section>
+  <div class="latestcards">
+    <div class="container">
+      <div class="latestcardsInner">
+
+             <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+
+        <figure class="latestcard1">
+          <img src="./assets/img/image1-copyright.jpg" alt="">
+        </figure>
+
+       <figcaption>
+          <span>CLUBS</span>
+          <h5 class="latestcarddetail">The Art of playing cricket: the world's famous club</h5>
+          <span class="latestcarddates"> Aug 16, 2023  . 0 comments</span>
+        </figcaption>
+
+
+
+      </div>
+        <div class="swiper-slide">
+
+        <figure class="latestcard1">
+          <img src="./assets/img/post12-copyright.jpg" alt="">
+        </figure>
+
+         <figcaption>
+          <span>CLUBS</span>
+          <h5 class="latestcarddetail">India's cricket stars hit the recrd ball count</h5>
+          <span class="latestcarddates"> Aug 16, 2023  . 0 comments</span>
+        </figcaption>
+
+
+
+      </div>
+        <div class="swiper-slide">
+
+        <figure class="latestcard1">
+          <img src="./assets/img/post13-copyright.jpg" alt="">
+        </figure>
+
+        <figcaption>
+          <span>CLUBS</span>
+          <h5 class="latestcarddetail">Five minutes that will take your breath away</h5>
+          <span class="latestcarddates"> Aug 16, 2023  . 0 comments</span>
+        </figcaption>
+
+
+
+      </div>
+        <div class="swiper-slide">
+
+        <figure class="latestcard1">
+          <img src="./assets/img/post17-copyright.jpg" alt="">
+        </figure>
+
+        <figcaption>
+          <span>CLUBS</span>
+          <h5 class="latestcarddetail">All time cricket favorite players and team</h5>
+          <span class="latestcarddates"> Aug 16, 2023  . 0 comments</span>
+        </figcaption>
+
+
+
+      </div>
+
+           <div class="swiper-slide">
+
+        <figure class="latestcard1">
+          <img src="./assets/img/post18-copyright.jpg" alt="">
+        </figure>
+
+        <figcaption>
+          <span>CLUBS</span>
+          <h5 class="latestcarddetail">India's cricket stars hit the recrd ball count</h5>
+          <span class="latestcarddates"> Aug 16, 2023  . 0 comments</span>
+        </figcaption>
+
+
+
+      </div>
+
+           <div class="swiper-slide">
+
+        <figure class="latestcard1">
+          <img src="./assets/img/post48-copyright.jpg" alt="">
+        </figure>
+
+        <figcaption>
+          <span>CLUBS</span>
+          <h5 class="latestcarddetail">The Art of playing cricket: the world's famous club</h5>
+          <span class="latestcarddates"> Aug 16, 2023  . 0 comments</span>
+        </figcaption>
+
+
+
+      </div>
+
+           <div class="swiper-slide">
+
+        <figure class="latestcard1">
+          <img src="./assets/img/post49-copyright.jpg" alt="">
+        </figure>
+
+        <figcaption>
+          <span>CLUBS</span>
+          <h5 class="latestcarddetail">Five minutes that will take your breath away</h5>
+          <span class="latestcarddates"> Aug 16, 2023  . 0 comments</span>
+        </figcaption>
+
+
+
+      </div>
+      
+   
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ...updowncards.. -->
+
+ <section class="updowncards">
+  <div class="container">
+    <div class="updowncardsInner">
+      <div class="row">
+        <div class="col-lg-3">
+          <figure class="facilitation">
+            <img  src="./assets/img/plate-partners-1-copyright.png" alt="">
+          </figure>
+        </div>
+
+        <div class="col-lg-3">
+          <figure class="facilitation">
+            <img  src="./assets/img/plate-partners-2-copyright.png" alt="">
+          </figure>
+        </div>
+
+        <div class="col-lg-3">
+          <figure class="facilitation">
+            <img  src="./assets/img/plate-partners-3-copyright.png" alt="">
+          </figure>
+        </div>
+
+        <div class="col-lg-3">
+          <figure class="facilitation">
+            <img  src="./assets/img/plate-partners-4-copyright.png" alt="">
+          </figure>
+        </div>
+
+        <div class="col-lg-3">
+          <figure class="facilitation">
+            <img  src="./assets/img/plate-partners-5-copyright.png" alt="">
+          </figure>
+        </div>
+
+        <div class="col-lg-3">
+          <figure class="facilitation">
+            <img  src="./assets/img/plate-partners-6-copyright.png" alt="">
+          </figure>
+        </div>
+
+        <div class="col-lg-3">
+          <figure class="facilitation">
+            <img  src="./assets/img/plate-partners-7-copyright.png" alt="">
+          </figure>
+        </div>
+
+        <div class="col-lg-3">
+          <figure class="facilitation">
+            <img  src="./assets/img/plate-partners-8-copyright.png" alt="">
+          </figure>
+        </div>
+
+       
+      </div>
+    </div>
+  </div>
+ </section>
+
+           <!-- ...sechero... -->
+ <section class="sechero">
+  <img  class="Herobg"   src="./assets/img/image1-copyright.jpg" alt="">
+  <div class="container">
+    <div class="innerhero">
+  
+      <div class="row">
+        <div class="col-lg-4 ">
+          <h6 class="heroTxt mb-4"> WELCOME</h6>
+          <h3 class="heroEx mb-5"> Experience the true joy of professional cricket games</h3>
+          <button type="button" class="btn btn-danger">About US</button>
+         
+        </div>
+        <div class="col-lg-4"></div>
+        <div class="col-lg-4"></div>
+      </div>
+
+
+    </div>
+  </div>
+ </section>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="./assets/js/main.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

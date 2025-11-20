@@ -1,0 +1,507 @@
+body {
+    font-size: 1rem;
+
+}
+
+.hero {
+    padding: 5vh 0;
+    position: relative;
+    color: white;
+}
+
+.hero::after {
+    position: absolute;
+    content: '';
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    background-color: rgba(0, 0, 0, 0.7);
+
+}
+
+.bgImg {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: -2;
+    object-fit: cover;
+}
+
+.DesImg {
+    aspect-ratio: 1/0.75;
+    background-color: #eaeaea;
+}
+
+.DesImg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.DesHeading {
+    font-size: 2em;
+
+}
+
+.DesHeading small {
+    display: block;
+    font-size: 70%;
+}
+
+.btn-group {
+    position: fixed;
+    z-index: 5;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    flex-direction: column;
+}
+
+.btn {
+    --bs-btn-border-radius: none;
+}
+
+.btncst {
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+
+.btn-danger {
+    border-radius: none !important;
+}
+
+.Smhandlers li {
+    list-style: none;
+
+}
+
+/* ...sec2... */
+.swipercards {
+    padding: 10vh 0;
+    background-color: grey;
+}
+
+.cards {
+
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+
+.cardImg {
+    /* aspect-ratio: 1/0.23; */
+    height: 3em;
+    width: 3em;
+    /* background-color: #eaeaea; */
+    overflow: hidden;
+
+}
+
+.cardImg img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
+
+.datecap {
+    font-size: 1em !important;
+}
+
+.scorecap {
+    font-size: 2em !important;
+}
+
+.leaguecap {
+    font-size: 1em !;
+}
+
+
+.sec3Img {
+    height: 57%;
+    width: 100%;
+}
+
+.Image {
+    height: 200px;
+    width: 250px;
+}
+
+
+
+
+
+
+
+/* ....sec3 media query.... */
+@media (max-width: 991.98px) {
+    .cardss {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+
+    }
+
+    .Image {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+
+    }
+
+    .cards figcaption {
+        padding: 0 1rem;
+        justify-content: start;
+    }
+}
+
+/* ...tables... */
+
+.csttbl {
+    padding: 7vh 0;
+    background-color: #eaeaea;
+}
+
+.Row1 {
+    /* padding: .7em .5em; */
+    display: flex;
+    border: .1em solid #a9a5a5;
+}
+
+.Pos {
+    flex: 1;
+    border-right: .1em solid #a9a5a5;
+    padding: .5em .5em;
+}
+.Team {
+    flex: 6;
+    border-right: .1em solid #a9a5a5;
+    padding: .5em .5em;
+}
+.ESc {
+    flex: 2;
+    border-right: .1em solid #a9a5a5;
+    padding: .5em .5em;
+}
+.WSc {
+    flex: 2;
+    border-right: .1em solid #a9a5a5;
+    padding: .5em .5em;
+}
+.LSc {
+    flex: 2;
+    border-right: .1em solid #a9a5a5;
+    padding: .5em .5em;
+}
+.PSc {
+    flex: 2;
+    padding: .5em .5em;
+
+}
+
+                   /* ..tablesrow1.. */
+.csttblh1{
+    font-size: 1em;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.csttblh2{
+    font-size: 3em;
+    text-align: center;
+    font-weight: bolder;
+}
+.InnerTableHeading{
+    color: white;
+    font-weight: bold;
+    background-color: #000000;
+    padding: 2vh 0;
+    padding-left: .5em;
+    text-align: start;
+    border-top: .5em solid hsla(0, 99%, 55%, 0.863);
+}                   
+
+.row2{
+    display: flex;
+    border: .1em solid #a9a5a5;
+    background-color: #fff;
+}
+.Pos1{
+    flex: 1;
+    border-right: .1em solid #a9a5a5;
+    padding: .03em .5em;
+}
+.Team1{
+   
+    flex: 6;
+    border-right: .1em solid #a9a5a5;
+    padding: .03em .5em;
+}
+.ESc1{
+    flex: 2;
+    border-right: .1em solid #a9a5a5;
+    padding: .03em .5em;
+}
+.WSc1{
+    flex: 2;
+    border-right: .1em solid #a9a5a5;
+    padding: .03em .5em;
+}
+.LSc1{
+    flex: 2;
+    border-right: .1em solid #a9a5a5;
+    padding: .03em .5em;
+}
+.PSc1{
+    flex: 2;
+    padding: .03em .5em;
+    
+}
+.TeamImg{
+    height: 27px;
+    width: 27px;
+    overflow: hidden;
+}
+.TeamImg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+   
+}
+
+.TeamdecImg{
+    display: flex;
+    flex-direction: row;
+    
+    
+}
+.TxtClr{
+    color: red;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ...sttsrow-css... */
+.statsrow {
+    padding: 15vh 0;
+}
+
+.detailstats {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.catgry {
+    font-size: 1em;
+    font-weight: bold;
+
+}
+
+.cnts {
+    font-size: 3.5em;
+    font-weight: bold;
+}
+
+/* ...picswipers... */
+.textAbvSwpr {
+    color: white;
+    text-align: center;
+    padding: 3vh 0;
+}
+
+.mainhd {
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.subhd {
+    font-size: 3em;
+    font-weight: bold;
+}
+
+.picsrowswiper {
+    background-color: hsl(165, 5%, 15%);
+    padding: 10vh 0;
+}
+
+.picbgswiper {
+
+    aspect-ratio: 1/.75;
+    background-color: #eaeaea;
+    overflow: hidden;
+}
+
+.picbgswiper img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.picsrowcap {
+    display: flex;
+    flex-direction: column;
+}
+
+.Pname {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+}
+
+.Pcat {
+    font-size: 1.2em;
+    font-weight: lighter;
+    color: white;
+}
+
+
+     /* ...latestcards... */
+.latestcards{
+    padding: 7vh 0;
+}     
+.latestcard1{
+    aspect-ratio: 1/.75;
+    overflow: hidden;
+    background-color: #eaeaea;
+}
+.latestcard1 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.latestcarddetail{
+    font-size: 1.2em;
+    font-weight: bold;
+}
+.latestcarddates{
+     font-size: 0.9em;
+    font-weight: lighter;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+               /* updowncards css */
+
+.updowncards{
+padding: 7vh 0;
+
+background-color: #eaeaea;
+          }
+
+ .facilitation{
+    aspect-ratio: 1/.5;
+  background-color: #fff;
+    overflow: hidden;
+    border: 1px solid rgb(102, 94, 94) ;
+    position: relative;
+ } 
+ 
+ .facilitation:after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    z-index: 2;
+    opacity: 0.75;
+ }
+ .facilitation:hover::after{
+    opacity: 0;
+  
+ }
+ .facilitation img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+ 
+ }
+
+.facilitation:hover{
+color:grey
+ }
+
+      
+              /*...hero2.. */
+
+.sechero{
+ position: relative;
+padding: 20vh 0;
+color: #fff;
+    }
+.sechero::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -2;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+.Herobg{
+position: absolute;
+width: 100%;
+height: 100%;
+top: 0;
+left: 0;
+z-index: -3;
+object-fit: cover;
+}  
+.heroTxt{
+    font-size: .7em;
+    font-weight: bold;
+}
+.heroEx{
+    font-size: 2em;
+    font-weight: bold;
+}
+/* .btn{
+        border-top-left-radius: 17%;
+    border-top-right-radius: 15%;
+    border-bottom-left-radius: 15%;
+    border-bottom-right-radius: 15%;
+} */
